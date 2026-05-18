@@ -1,0 +1,22 @@
+"use client";
+import { useState, useRef, useEffect } from "react";
+import { Send, User, Bot, Loader2 } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+
+type Message = {
+  id: number;
+  text: string;
+  sender: "user" | "ai";
+};
+
+const AI_RESPONSES = [
+  "I've analyzed your account. I can see you're on the Pro plan. Would you like me to upgrade you to the Enterprise tier?",
+  "The technical team has been notified. I've created ticket #9921 regarding the API latency.",
+  "Based on your usage history, you are projected to exceed your limits next week. I can auto-scale your resources now.",
+  "I have optimized your workflow. The new configuration saves approximately 40% on compute costs.",
+  "Access granted. Welcome to the Nova AI Developer Console.",
+];
+
+export default function Chatbot() {
+  const [messages, setMessages] = useState<Message[]>([
+    { id: 1, text: "Hello! I'm Nova Core. How can I optimize your business workflow today?", sender: "ai

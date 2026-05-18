@@ -1,0 +1,4 @@
+npx create-next-app@latest nova-ai
+# Select: TypeScript: Yes, Tailwind: Yes, ESLint: Yes, App Router: Yes, Src Dir: No
+cd nova-ai
+npm install framer-motion lucide-react clsx tailwind-merge
